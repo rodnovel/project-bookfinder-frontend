@@ -1,0 +1,40 @@
+/* =========================================
+   Bloque: Header
+   ========================================= */
+.header {
+  background-color: #121212;
+  border-bottom: 1px solid #2a2a2a;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.header__container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.25rem 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* =========================================
+   Elemento: Logo
+   ========================================= */
+.header__logo {
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+}
+
+.header__title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #f8c8dc; /* Título resaltado con el tono pastel */
+  letter-spacing: -0.5px;
+  transition: opacity 0.2s ease;
+}
+
+.header__title:hover {
+  opacity: 0.8;
+}

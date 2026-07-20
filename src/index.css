@@ -1,0 +1,23 @@
+@import url(./vendor/normalize.css);
+
+/* agregamos nuestras fuentes */
+@font-face {
+    font-family: 'Roboto';
+    font-style: normal;
+    font-weight: 400;
+    src: url('./vendor/fonts/roboto-v51-latin-regular.woff') format('woff');
+}
+
+@font-face {
+    font-family: 'Roboto';
+    font-style: normal;
+    font-weight: 700;
+    src: url('./vendor/fonts/roboto-v51-latin-700.woff') format('woff');
+}
+
+/* Indicamos su uso en la web */
+body {
+    font-family: 'Roboto', Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}

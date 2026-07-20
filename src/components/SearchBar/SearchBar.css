@@ -1,0 +1,101 @@
+/* =========================================
+   Bloque: Search Bar
+   ========================================= */
+.search-bar {
+  width: 100%;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.search-bar__form {
+  display: flex;
+  gap: 0.75rem;
+  width: 100%;
+}
+
+/* =========================================
+   Elemento: Input Wrapper (Contiene icono e input)
+   ========================================= */
+.search-bar__input-wrapper {
+  position: relative;
+  flex-grow: 1;
+  display: flex;
+  align-items: center;
+}
+
+.search-bar__icon {
+  position: absolute;
+  left: 1rem;
+  width: 20px;
+  height: 20px;
+  color: #7a7a7a;
+  pointer-events: none; /* Para que los clics pasen a través del icono hacia el input */
+  transition: color 0.2s ease;
+}
+
+.search-bar__input {
+  width: 100%;
+  padding: 0.85rem 1rem 0.85rem 3rem; /* Espacio extra a la izquierda para el icono */
+  background-color: #1e1e1e;
+  border: 1px solid #2a2a2a;
+  border-radius: 8px;
+  color: #f5f5f5;
+  font-size: 1rem;
+  font-family: inherit;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.search-bar__input::placeholder {
+  color: #7a7a7a;
+}
+
+/* Estado Focus del input: Cambiamos el color del borde y del icono */
+.search-bar__input:focus {
+  border-color: #f8c8dc;
+  box-shadow: 0 0 0 2px rgba(248, 200, 220, 0.1);
+}
+
+.search-bar__input:focus + .search-bar__icon,
+.search-bar__input-wrapper:focus-within .search-bar__icon {
+  color: #f8c8dc;
+}
+
+/* =========================================
+   Elemento: Botón
+   ========================================= */
+.search-bar__button {
+  padding: 0 1.5rem;
+  background-color: #f8c8dc;
+  color: #121212;
+  border: 2px solid #f8c8dc;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.search-bar__button:hover {
+  background-color: #f4a6c1;
+  border-color: #f4a6c1;
+  transform: translateY(-1px);
+}
+
+.search-bar__button:active {
+  transform: translateY(1px);
+}
+
+/* =========================================
+   Media Query para móviles
+   ========================================= */
+@media (max-width: 480px) {
+  .search-bar__form {
+    flex-direction: column;
+  }
+  
+  .search-bar__button {
+    padding: 0.85rem;
+    width: 100%;
+  }
+}

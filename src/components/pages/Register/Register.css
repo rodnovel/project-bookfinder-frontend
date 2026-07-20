@@ -1,0 +1,30 @@
+/* =========================================
+   Bloque: Register Page
+   ========================================= */
+.register-page {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  background-color: #121212;
+  min-height: calc(100vh - 140px); 
+  width: 100%; /* Asegura que abarque todo el ancho de la pantalla */
+}
+
+.register-page__container {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  animation: fadeIn 0.3s ease-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
