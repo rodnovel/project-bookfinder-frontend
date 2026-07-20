@@ -1,60 +1,18 @@
-Last login: Mon Jul 20 12:29:29 on ttys004
-rodrigonovelo@MacBook-Air-de-Rodrigo ~ % cd /Users/rodrigonovelo/Desktop/project-bookfinder-frontend 
-rodrigonovelo@MacBook-Air-de-Rodrigo project-bookfinder-frontend % git init
-Initialized empty Git repository in /Users/rodrigonovelo/Desktop/project-bookfinder-frontend/.git/
-rodrigonovelo@MacBook-Air-de-Rodrigo project-bookfinder-frontend % git add . 
-rodrigonovelo@MacBook-Air-de-Rodrigo project-bookfinder-frontend % git commit -m "primer commit"
-On branch main
+# Link del Proyexto subido en Vercel
+https://project-bookfinder-frontend.vercel.app/
+# React + Vite
 
-Initial commit
+This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
-Untracked files:
-  (use "git add <file>..." to include in what will be committed)
-	.DS_Store
+Currently, two official plugins are available:
 
-nothing added to commit but untracked files present (use "git add" to track)
-rodrigonovelo@MacBook-Air-de-Rodrigo project-bookfinder-frontend % git log
-fatal: your current branch 'main' does not have any commits yet
-rodrigonovelo@MacBook-Air-de-Rodrigo project-bookfinder-frontend % nano README.md
+- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
+- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
 
+## React Compiler
 
+The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
 
+## Expanding the ESLint configuration
 
-
-
-
-
-
-
-
-
-  UW PICO 5.09                                        File: README.md                                         Modified  
-
-#Proyecto Final
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-^G Get Help         ^O WriteOut         ^R Read File        ^Y Prev Pg          ^K Cut Text         ^C Cur Pos          
-^X Exit             ^J Justify          ^W Where is         ^V Next Pg          ^U UnCut Text       ^T To Spell        
+If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.

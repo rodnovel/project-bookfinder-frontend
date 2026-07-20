@@ -1,0 +1,145 @@
+/* =========================================
+   Bloque: Explorer
+   ========================================= */
+.explorer {
+  padding: 2rem;
+  background-color: #121212;
+  color: #f5f5f5;
+  min-height: calc(100vh - 140px);
+}
+
+.explorer__container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 320px; /* Lado principal fluido, sidebar fijo */
+  gap: 3rem;
+  align-items: start; /* Evita que el sidebar se estire verticalmente */
+}
+
+/* =========================================
+   Sección Principal (Izquierda)
+   ========================================= */
+.explorer__main {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.explorer__header {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  padding-bottom: 2rem;
+  border-bottom: 1px solid #2a2a2a;
+}
+
+.explorer__title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #f8c8dc;
+  margin: 0;
+}
+
+.explorer__subtitle {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin: 0 0 1.5rem 0;
+  color: #e0e0e0;
+}
+
+/* Grid dinámico para los resultados */
+.explorer__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 1.5rem;
+}
+
+.explorer__empty-state {
+  text-align: center;
+  padding: 4rem 2rem;
+  background-color: #1e1e1e;
+  border-radius: 12px;
+  border: 1px dashed #2a2a2a;
+  color: #7a7a7a;
+}
+
+/* =========================================
+   Barra Lateral / Recomendaciones (Derecha)
+   ========================================= */
+.explorer__sidebar {
+  position: sticky;
+  top: 100px; /* Se queda fijo al hacer scroll si hay muchos resultados */
+}
+
+.explorer__sidebar-content {
+  background-color: #1e1e1e;
+  border: 1px solid #2a2a2a;
+  border-radius: 12px;
+  padding: 1.5rem;
+}
+
+.explorer__sidebar-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #f8c8dc;
+  margin: 0 0 0.5rem 0;
+}
+
+.explorer__sidebar-desc {
+  font-size: 0.85rem;
+  color: #a0a0a0;
+  margin: 0 0 1.5rem 0;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid #2a2a2a;
+}
+
+/* En el sidebar, queremos que las tarjetas se apilen verticalmente */
+.explorer__recommendations-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  align-items: center; /* Centra las tarjetas si el sidebar es más ancho */
+}
+
+/* Hacemos que las BookCards en el sidebar ocupen todo el ancho disponible */
+.explorer__recommendations-list .book-card {
+  max-width: 100%; 
+}
+
+/* =========================================
+   Media Queries para Responsividad
+   ========================================= */
+@media (max-width: 992px) {
+  /* En tablets y móviles, colapsamos el grid a una sola columna */
+  .explorer__container {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+  
+  .explorer__sidebar {
+    position: static; /* Quitamos el sticky en móviles */
+    order: 2; /* Asegura que vaya debajo de los resultados */
+  }
+
+  /* Si colapsa, mostramos las recomendaciones en grid en lugar de lista vertical */
+  .explorer__recommendations-list {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  
+  .explorer__recommendations-list .book-card {
+    max-width: 220px; /* Devolvemos un max-width para que se vean bien en fila */
+  }
+}
+
+@media (max-width: 480px) {
+  .explorer {
+    padding: 1rem;
+  }
+  
+  .explorer__grid {
+    grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); /* Tarjetas más pequeñas en móvil */
+  }
+}
